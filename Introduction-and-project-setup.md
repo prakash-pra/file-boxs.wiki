@@ -2,7 +2,7 @@
 
 File boxs is a web based application for uploading file on boxs.
 
-## Setting up your development environment
+### Setting up your development environment
 
 ### Step: 1
 Setup Node js and Npm
